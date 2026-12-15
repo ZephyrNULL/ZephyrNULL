@@ -32,14 +32,15 @@ I'm a Computer Science undergraduate passionate about the intersection of softwa
 ## ⟡ Tech Stack & Tools
 
 ### ⌁ Software & AI
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+### ⌁ Software & AI
+![Python](https://img.shields.io/badge/Python-3.x-3670A0)
+![C](https://img.shields.io/badge/C-Systems-A8B9CC)
+![C++](https://img.shields.io/badge/C%2B%2B-20-00599C)
+![NumPy](https://img.shields.io/badge/NumPy-Scientific-013243)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-Plotting-11557c)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626)
+![Arch Linux](https://img.shields.io/badge/Arch%20Linux-OS-1793D1)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-Linux-E95420)
 
 ### ⌁ Hardware & Robotics *(Hobby)*
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
