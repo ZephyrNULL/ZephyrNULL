@@ -32,7 +32,6 @@ I'm a Computer Science undergraduate passionate about the intersection of softwa
 ## ⟡ Tech Stack & Tools
 
 ### ⌁ Software & AI
-### ⌁ Software & AI
 ![Python](https://img.shields.io/badge/Python-3.x-3670A0)
 ![C](https://img.shields.io/badge/C-Systems-A8B9CC)
 ![C++](https://img.shields.io/badge/C%2B%2B-20-00599C)
@@ -42,9 +41,10 @@ I'm a Computer Science undergraduate passionate about the intersection of softwa
 ![Arch Linux](https://img.shields.io/badge/Arch%20Linux-OS-1793D1)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-Linux-E95420)
 
-### ⌁ Hardware & Robotics *(Hobby)*
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+
+### ⌁ Hardware & Robotics (Hobby)
+![Arduino](https://img.shields.io/badge/Arduino-Microcontrollers-00878F)
+![ESP32](https://img.shields.io/badge/ESP32-IoT%20%26%20WiFi-E7352C)
 
 ---
 
