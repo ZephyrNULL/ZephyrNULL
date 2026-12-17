@@ -34,6 +34,8 @@
 
 ---
 
+<div align="center">
+
 ## Skills
 
 ### Languages
@@ -47,12 +49,17 @@
 ### AI &amp; ML
 
 <p>
-  <img src="https://skillicons.dev/icons?i=jupyter&theme=dark" alt="Jupyter Notebook" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter Notebook" height="48" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" height="48" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="Pandas" height="48" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" height="48" />
 </p>
----
+
+### Operating Systems
+
+<p><img src="https://skillicons.dev/icons?i=ubuntu,kali,windows&theme=dark&perline=12" alt="Ubuntu, Kali Linux, Windows" /></p>
+
+</div>
 
 ## ⟡ GitHub Stats
 
