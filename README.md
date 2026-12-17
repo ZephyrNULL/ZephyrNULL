@@ -25,14 +25,13 @@
 ## ∴ Featured Projects
 
 | Project | Description | Stack |
-|--------|-------------|-------|
-| [ai-emotional-support](https://github.com/xyrenExo/ai-emotional-support) | AI-powered emotional support assistant with empathetic conversations & mood tracking | Python |
-| [full-stack-ai-counselling-system](https://github.com/xyrenExo/full-stack-ai-counselling-system) | 24/7 AI mental health counselling platform with conversational AI & data insights | Python |
-| [Google-Go-Emotions](https://github.com/xyrenExo/Google-Go-Emotions) | Emotion analysis on Reddit Comments Dataset | Jupyter Notebook |
-| [binance-square-automated-posting](https://github.com/xyrenExo/binance-square-automated-posting) | Automation tool for Binance Square content posting | TypeScript |
-| [full-stack-quora-reddit-rss-scrape-web](https://github.com/xyrenExo/full-stack-quora-reddit-rss-scrape-web) | Reddit & Quora scraper for data collection | TypeScript |
+| :--- | :--- | :---: |
+| [**ai-emotional-support**](https://github.com/xyrenExo/ai-emotional-support) | AI-powered emotional support assistant featuring empathetic conversations & mood tracking | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**full-stack-ai-counselling-system**](https://github.com/xyrenExo/full-stack-ai-counselling-system) | 24/7 AI mental health counselling platform with conversational AI & data insights | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**Google-Go-Emotions**](https://github.com/xyrenExo/Google-Go-Emotions) | Emotion classification & analysis on the Reddit Comments Dataset | ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) |
+| [**binance-square-automated-posting**](https://github.com/xyrenExo/binance-square-automated-posting) | Automated content publishing tool built for Binance Square | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+| [**full-stack-quora-reddit-rss-scrape-web**](https://github.com/xyrenExo/full-stack-quora-reddit-rss-scrape-web) | Full-stack Reddit & Quora RSS scraper for automated data collection | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
 
----
 
 <div align="center">
 
