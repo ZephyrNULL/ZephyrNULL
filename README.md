@@ -1,10 +1,15 @@
-# Hi, I'm Chamidu — @ZephyrNULL
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F7FF&width=435&lines=CS+Student+%7C+Robotics+Hobbyist;Building+Smart+Systems+from+Scratch;AI+%2F+ML+Explorer)](https://git.io/typing-svg)
-### ⊞ Computer Science Student | ⊞ Electronics & Robotics Hobbyist | ⊞ AI & ML Explorer
+<div align="center">
+<img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="" />
+<h1>Zephyr NULL</h1>
+<p><b>I'm a Computer Science undergraduate passionate about the intersection of software and hardware. While I sharpen my CS fundamentals in the classroom, I spend my free time building circuits, tinkering with microcontrollers, and programming robots from scratch. I'm also deeply fascinated by AI and Machine Learning — especially applying intelligent algorithms to physical systems.</b></p>
+<p><a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Dart%20%C2%B7%20TypeScript%20%C2%B7%20Jupyter%20Notebook%20%C2%B7%20C%2B%2B" alt="" /></a></p>
+<p><a href="https://github.com/zephyrnull"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: Follow" /></a></p>
+<p><img src="https://komarev.com/ghpvc/?username=zephyrnull&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/zephyrnull?label=Followers&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub followers" />
+<img src="https://img.shields.io/github/stars/zephyrnull?affiliations=OWNER&label=Stars&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub stars" /></p>
+</div>
 
 [![GitHub profile card](https://githubcard.com/ZephyrNULL.svg?template=pro-brutalist)](https://githubcard.com/ZephyrNULL/card?utm_source=github&utm_medium=readme&template=pro-brutalist)
-
-I'm a Computer Science undergraduate passionate about the intersection of software and hardware. While I sharpen my CS fundamentals in the classroom, I spend my free time building circuits, tinkering with microcontrollers, and programming robots from scratch. I'm also deeply fascinated by AI and Machine Learning — especially applying intelligent algorithms to physical systems.
 
 ---
 
