@@ -34,23 +34,24 @@
 
 ---
 
-## ⟡ Tech Stack & Tools
+## Skills
 
-### ⌁ Software & AI
-![Python](https://img.shields.io/badge/Python-3.x-3670A0)
-![C](https://img.shields.io/badge/C-Systems-A8B9CC)
-![C++](https://img.shields.io/badge/C%2B%2B-20-00599C)
-![NumPy](https://img.shields.io/badge/NumPy-Scientific-013243)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-Plotting-11557c)
-![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626)
-![Arch Linux](https://img.shields.io/badge/Arch%20Linux-OS-1793D1)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-Linux-E95420)
+### Languages
 
+<p><img src="https://skillicons.dev/icons?i=js,typescript,cpp,python,c&theme=dark&perline=12" alt="JavaScript, TypeScript, C++, Python, C" /></p>
 
-### ⌁ Hardware & Robotics (Hobby)
-![Arduino](https://img.shields.io/badge/Arduino-Microcontrollers-00878F)
-![ESP32](https://img.shields.io/badge/ESP32-IoT%20%26%20WiFi-E7352C)
+### Frontend
 
+<p><img src="https://skillicons.dev/icons?i=html,css&theme=dark&perline=12" alt="HTML, CSS" /></p>
+
+### AI &amp; ML
+
+<p>
+  <img src="https://skillicons.dev/icons?i=jupyter&theme=dark" alt="Jupyter Notebook" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="Pandas" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" height="48" />
+</p>
 ---
 
 ## ⟡ GitHub Stats
