@@ -70,6 +70,7 @@
   </a>
 </p>
 </div>
+<hr>
 ## ⟡ Contribution Graph
 > *An annual retrospective mapping out a full year of continuous coding, experimentation, and problem-solving.*<br>
 > *From low-level C architecture to full-stack applications and hardware scripts, this graph captures the journey.*<br>
@@ -78,6 +79,7 @@
 [![ZephyrNull's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ZephyrNull&theme=gotham&area=true&hide_border=true&days=90&height=400&radius=3)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 <div align="center">
+  <hr>
 ## ⌬ Let's Connect
 
 I'm always open to collaborating on open-source robotics projects, AI research, or hackathons. Let's build something cool!
