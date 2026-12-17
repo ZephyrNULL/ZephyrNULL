@@ -60,7 +60,7 @@
 <p><img src="https://skillicons.dev/icons?i=ubuntu,kali,windows&theme=dark&perline=12" alt="Ubuntu, Kali Linux, Windows" /></p>
 
 </div>
-
+<div align="center">
 ## ⟡ GitHub Stats
 
 <p align="left">
@@ -68,7 +68,7 @@
     <img src="./profile/streak.svg" alt="GitHub Streak" />
   </a>
 </p>
-
+</div>
 ## ⟡ Contribution Graph
 > *An annual retrospective mapping out a full year of continuous coding, experimentation, and problem-solving.*<br>
 > *From low-level C architecture to full-stack applications and hardware scripts, this graph captures the journey.*<br>
@@ -76,7 +76,7 @@
 
 [![ZephyrNull's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ZephyrNull&theme=gotham&area=true&hide_border=true&days=90&height=400&radius=3)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
-
+<div align=""center>
 ## ⌬ Let's Connect
 
 I'm always open to collaborating on open-source robotics projects, AI research, or hackathons. Let's build something cool!
@@ -87,4 +87,5 @@ I'm always open to collaborating on open-source robotics projects, AI research, 
 
 ---
 
-> *"The best way to predict the future is to invent it."* 🚀
+> *"The best way to predict the future is to invent it."
+</div>
