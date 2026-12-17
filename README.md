@@ -74,7 +74,7 @@
 > *From low-level C architecture to full-stack applications and hardware scripts, this graph captures the journey.*<br>
 > *Each recorded contribution stands as a milestone in building a deeper, first-principles understanding of computer science.*
 
-![3D Contribution Graph](./profile-3d-contrib/profile-night-rainbow.svg)
+[![ZephyrNull's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ZephyrNull&theme=gotham&area=true&hide_border=true&days=90&height=400&radius=3)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 
 ## ⌬ Let's Connect
