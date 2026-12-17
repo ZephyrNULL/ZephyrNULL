@@ -61,9 +61,10 @@
 
 </div>
 <div align="center">
-## ⟡ GitHub Stats
+<hr>
+# ⟡ GitHub Stats
 
-<p align="left">
+<p align="center">
   <a href="https://git.io/streak-stats">
     <img src="./profile/streak.svg" alt="GitHub Streak" />
   </a>
@@ -76,7 +77,7 @@
 
 [![ZephyrNull's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ZephyrNull&theme=gotham&area=true&hide_border=true&days=90&height=400&radius=3)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
-<div align=""center>
+<div align="center">
 ## ⌬ Let's Connect
 
 I'm always open to collaborating on open-source robotics projects, AI research, or hackathons. Let's build something cool!
