@@ -39,7 +39,7 @@
 
 ### Languages
 
-<p><img src="https://skillicons.dev/icons?i=js,typescript,cpp,python,c&theme=dark&perline=12" alt="JavaScript, TypeScript, C++, Python, C" /></p>
+<p><img src="https://skillicons.dev/icons?i=js,cpp,python,c&theme=dark&perline=12" alt="JavaScript, C++, Python, C" /></p>
 
 ### Frontend
 
