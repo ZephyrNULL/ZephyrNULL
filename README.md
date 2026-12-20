@@ -40,7 +40,7 @@
 ### Languages
 <p>
   <img src="https://skillicons.dev/icons?i=js,cpp,python,c,matlab&theme=dark&perline=12" alt="JavaScript, C++, Python, C, MATLAB" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/octave/octave-original.svg" alt="GNU Octave" height="48" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Gnu-octave-logo.svg" alt="GNU Octave" height="48" />
 </p>
 
 ### Frontend
