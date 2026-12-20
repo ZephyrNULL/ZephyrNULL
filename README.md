@@ -38,8 +38,10 @@
 ## Skills
 
 ### Languages
-
-<p><img src="https://skillicons.dev/icons?i=js,cpp,python,c&theme=dark&perline=12" alt="JavaScript, C++, Python, C" /></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=js,cpp,python,c,matlab&theme=dark&perline=12" alt="JavaScript, C++, Python, C, MATLAB" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/octave/octave-original.svg" alt="GNU Octave" height="48" />
+</p>
 
 ### Frontend
 
