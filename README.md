@@ -54,6 +54,10 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" height="48" />
 </p>
 
+### Version Control
+
+<p><img src="https://skillicons.dev/icons?i=git,github&theme=dark&perline=12" alt="Git, GitHub" /></p>
+
 ### Operating Systems
 
 <p><img src="https://skillicons.dev/icons?i=ubuntu,kali,windows&theme=dark&perline=12" alt="Ubuntu, Kali Linux, Windows" /></p>
