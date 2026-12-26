@@ -39,30 +39,30 @@
 
 ### Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=js,cpp,python,c,matlab&theme=dark&perline=12" alt="JavaScript, C++, Python, C, MATLAB" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Gnu-octave-logo.svg" alt="GNU Octave" height="48" />
+  <img src="https://skillicons.dev/icons?i=js,cpp,python,c,matlab&theme=dark&perline=12" alt="JavaScript, C++, Python, C, MATLAB" height="32" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Gnu-octave-logo.svg" alt="GNU Octave" height="32" />
 </p>
 
 ### Frontend
 
-<p><img src="https://skillicons.dev/icons?i=html,css&theme=dark&perline=12" alt="HTML, CSS" /></p>
+<p><img src="https://skillicons.dev/icons?i=html,css&theme=dark&perline=12" alt="HTML, CSS" height="32" /></p>
 
 ### AI &amp; ML
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter Notebook" height="48" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" height="48" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="Pandas" height="48" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter Notebook" height="32" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" height="32" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="Pandas" height="32" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" height="32" />
 </p>
 
 ### Version Control
 
-<p><img src="https://skillicons.dev/icons?i=git,github&theme=dark&perline=12" alt="Git, GitHub" /></p>
+<p><img src="https://skillicons.dev/icons?i=git,github&theme=dark&perline=12" alt="Git, GitHub" height="32" /></p>
 
 ### Operating Systems
 
-<p><img src="https://skillicons.dev/icons?i=ubuntu,kali,windows&theme=dark&perline=12" alt="Ubuntu, Kali Linux, Windows" /></p>
+<p><img src="https://skillicons.dev/icons?i=ubuntu,kali,windows&theme=dark&perline=12" alt="Ubuntu, Kali Linux, Windows" height="32" /></p>
 
 </div>
 <div align="center">
