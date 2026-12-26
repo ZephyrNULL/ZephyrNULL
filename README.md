@@ -41,11 +41,12 @@
 <p>
   <img src="https://skillicons.dev/icons?i=js,cpp,python,c,matlab&theme=dark&perline=12" alt="JavaScript, C++, Python, C, MATLAB" height="32" />
   <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Gnu-octave-logo.svg" alt="GNU Octave" height="32" />
+  <img src="https://skillicons.dev/icons?i=html,css&theme=dark&perline=12" alt="HTML, CSS" height="32" />
 </p>
 
-### Frontend
 
-<p><img src="https://skillicons.dev/icons?i=html,css&theme=dark&perline=12" alt="HTML, CSS" height="32" /></p>
+
+
 
 ### AI &amp; ML
 
